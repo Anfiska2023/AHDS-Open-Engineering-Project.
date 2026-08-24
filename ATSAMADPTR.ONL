@@ -1,0 +1,3981 @@
+(PCB ATSAMADPTR
+ (description
+  (timeStamp "2025 12 04 19 58 11")
+  (program "CAPTURE.EXE" (Version "23.1-2023"))
+  (source "Original data from OrCAD/CAPTURE schematic")
+  (title "Adapter Board")
+  (date "Thursday, December 04, 2025")
+  (document "atsamadptr.dsn")
+  (revision "")
+  (organization "")
+  (address1 "")
+  (address2 "")
+  (address3 "")
+  (address4 "")
+  (partvaluecombine "{Value}")
+  (pcbfootprintcombine "{PCB Footprint}"))
+ (structure )
+ (placement
+  (component CON17_0
+   (place J3
+    (property 
+     (timestamp 01015D7C)
+     ("Source Package" CON17_0)
+     (Value CON17)
+     ("PCB Footprint" MOLEX_SL_17P))))
+  (component CRYSTAL
+   (place Y1
+    (property 
+     (timestamp 0101B18F)
+     ("Source Package" CRYSTAL)
+     (Value 32768khz)
+     ("PCB Footprint" XTAL_MU00525_NDK))))
+  (component LED
+   (place CR44
+    (property 
+     (timestamp 0101D09B)
+     ("Source Package" LED)
+     (Value led)
+     ("PCB Footprint" 0603)))
+   (place CR45
+    (property 
+     (timestamp 0101D471)
+     ("Source Package" LED)
+     (Value led)
+     ("PCB Footprint" 0603)))
+   (place CR46
+    (property 
+     (timestamp 0101D56E)
+     ("Source Package" LED)
+     (Value led)
+     ("PCB Footprint" 0603)))
+   (place CR47
+    (property 
+     (timestamp 0101D670)
+     ("Source Package" LED)
+     (Value led)
+     ("PCB Footprint" 0603))))
+  (component CON14_2
+   (place J6
+    (property 
+     (timestamp 0100EC2B)
+     ("Source Package" CON14_2)
+     (Value "SPARE GPIO")
+     ("PCB Footprint" MOLEX_SL_14P))))
+  (component CAP
+   (place C32
+    (property 
+     (timestamp 0100447B)
+     ("Source Package" CAP)
+     (Value 10uF)
+     ("PCB Footprint" 0603)))
+   (place C35
+    (property 
+     (timestamp 0100446E)
+     ("Source Package" CAP)
+     (Value 10uF)
+     ("PCB Footprint" 0603)))
+   (place C36
+    (property 
+     (timestamp 01012B8A)
+     ("Source Package" CAP)
+     (Value "100nF X7R")
+     ("PCB Footprint" 0603)))
+   (place C42
+    (property 
+     (timestamp 01004495)
+     ("Source Package" CAP)
+     (Value 10uF)
+     ("PCB Footprint" 0603)))
+   (place C43
+    (property 
+     (timestamp 01011FB9)
+     ("Source Package" CAP)
+     (Value "100nF X7R")
+     ("PCB Footprint" 0603)))
+   (place C45
+    (property 
+     (timestamp 01004488)
+     ("Source Package" CAP)
+     (Value 10uF)
+     ("PCB Footprint" 0603))))
+  (component "PUSHBUTTON-FSM_0"
+   (place PW1
+    (property 
+     (timestamp 00FF8AC8)
+     ("Source Package" "PUSHBUTTON-FSM_0")
+     (Value "RESET MCU")
+     ("PCB Footprint" "SWITCH-FSM")))
+   (place PW2
+    (property 
+     (timestamp 01013702)
+     ("Source Package" "PUSHBUTTON-FSM_0")
+     (Value "RESET LCD")
+     ("PCB Footprint" "SWITCH-FSM"))))
+  (component DIODE
+   (place CR25
+    (property 
+     (timestamp 01011410)
+     ("Source Package" DIODE)
+     (Value DFLS130L)
+     ("PCB Footprint" "DFLS130L-7"))))
+  (component "R-785-1_0.0"
+   (place U8
+    (property 
+     (timestamp 01003A1A)
+     ("Source Package" "R-785-1_0.0")
+     (Value "R-78B5.0-1.0")
+     ("PCB Footprint" "R-78BXX"))))
+  (component AT24HC02C_1
+   (place U3
+    (property 
+     (timestamp 01010A2B)
+     ("Source Package" AT24HC02C_1)
+     (Value "AT24CM02-SSHD-T")
+     ("PCB Footprint" SO8))))
+  (component CON6_2
+   (place J2
+    (property 
+     (timestamp 00FF9233)
+     ("Source Package" CON6_2)
+     (Value "SPI interface")
+     ("PCB Footprint" MOLEX_SL_6P))))
+  (component Cap
+   (place C39
+    (property 
+     (timestamp 0100944D)
+     ("Source Package" Cap)
+     (Value 10uF)
+     ("PCB Footprint" 0603)))
+   (place C40
+    (property 
+     (timestamp 01009445)
+     ("Source Package" Cap)
+     (Value 100nF)
+     ("PCB Footprint" 0603)))
+   (place C46
+    (property 
+     (timestamp 010094D3)
+     ("Source Package" Cap)
+     (Value nu)
+     ("PCB Footprint" 0603))))
+  (component CAP_AXIAL
+   (place C33
+    (property 
+     (timestamp 010039F5)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" CAP_AXIAL)
+     (VOLT 35V)
+     (Value 330nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C41
+    (property 
+     (timestamp 01003A3A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" CAP_AXIAL)
+     (VOLT 35V)
+     (Value 330nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C12
+    (property 
+     (timestamp 0100BFF3)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" CAP_AXIAL)
+     (VOLT 100V)
+     (Value 6pF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C13
+    (property 
+     (timestamp 0100C03F)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" CAP_AXIAL)
+     (VOLT 100V)
+     (Value 6pF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603))))
+  (component AT24HC02C_0
+   (place U6
+    (property 
+     (timestamp 01002687)
+     ("Source Package" AT24HC02C_0)
+     (Value "BR24L01AF-WE2")
+     ("PCB Footprint" SO8))))
+  (component CON6_3
+   (place J4
+    (property 
+     (timestamp 01006CF9)
+     ("Source Package" CON6_3)
+     (Value "Vout for external connections")
+     ("PCB Footprint" MOLEX_SL_6P))))
+  (component "CAP NP"
+   (place C28
+    (property 
+     (timestamp 01002667)
+     ("Source Package" "CAP NP")
+     (Value 100nF)
+     ("PCB Footprint" 0603)))
+   (place C4
+    (property 
+     (timestamp 01010A0B)
+     ("Source Package" "CAP NP")
+     (Value 100nF)
+     ("PCB Footprint" 0603))))
+  (component DM320119_GR_11
+   (place U2
+    (property 
+     (timestamp 000000E9)
+     ("Source Package" DM320119_GR_11)
+     (Value DM320119)
+     ("PCB Footprint" DM320119))))
+  (component RES_0
+   (place R25
+    (property 
+     (timestamp 010094AB)
+     ("Source Package" RES_0)
+     (Value 330R)
+     ("PCB Footprint" 0603)))
+   (place R26
+    (property 
+     (timestamp 01009494)
+     ("Source Package" RES_0)
+     (Value 56.2k)
+     ("PCB Footprint" 0603)))
+   (place R23
+    (property 
+     (timestamp 01009FD6)
+     ("Source Package" RES_0)
+     (Value 100R)
+     ("PCB Footprint" 0603))))
+  (component CON4_2
+   (place J8
+    (property 
+     (timestamp 01001654)
+     ("Source Package" CON4_2)
+     (Value "I2C interface")
+     ("PCB Footprint" MOLEX_SL_4P))))
+  (component CON2_0
+   (place J7
+    (property 
+     (timestamp 010048FF)
+     ("Source Package" CON2_0)
+     (Value "Vin POWER")
+     ("PCB Footprint" MOLEX_SL_2P))))
+  (component CON6_1
+   (place J5
+    (property 
+     (timestamp 00FFFB31)
+     ("Source Package" CON6_1)
+     (Value "RS485 interface")
+     ("PCB Footprint" MOLEX_SL_6P))))
+  (component TLV2371_0
+   (place U9
+    (property 
+     (timestamp 0100949F)
+     ("Source Package" TLV2371_0)
+     (Value TLV2371)
+     ("PCB Footprint" "SOT23-5"))))
+  (component "GEN4-UPA_0"
+   (place U1
+    (property 
+     (timestamp 0100B5BE)
+     ("Source Package" "GEN4-UPA_0")
+     (Value "GEN4-UPA")
+     ("PCB Footprint" "GEN4-PA"))))
+  (component CON2_1
+   (place J9
+    (property 
+     (timestamp 0100AAF0)
+     ("Source Package" CON2_1)
+     (Value "DAC out")
+     ("PCB Footprint" MOLEX_SL_2P))))
+  (component "SMT_0805_50V_X7R_100pF-0.1uF"
+   (place C20
+    (property 
+     (timestamp 01007219)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C21
+    (property 
+     (timestamp 0100737E)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C22
+    (property 
+     (timestamp 01007388)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C23
+    (property 
+     (timestamp 010073CD)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C24
+    (property 
+     (timestamp 010073D7)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C25
+    (property 
+     (timestamp 01007481)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C26
+    (property 
+     (timestamp 0100743C)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C27
+    (property 
+     (timestamp 01007446)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C29
+    (property 
+     (timestamp 0100748B)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C1
+    (property 
+     (timestamp 00FF947B)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C2
+    (property 
+     (timestamp 00FF8BE7)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C3
+    (property 
+     (timestamp 010136F0)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C5
+    (property 
+     (timestamp 0100BA38)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C6
+    (property 
+     (timestamp 0100BA2E)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C7
+    (property 
+     (timestamp 00FF948F)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C8
+    (property 
+     (timestamp 00FF8BAF)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C9
+    (property 
+     (timestamp 00FF8BCB)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C30
+    (property 
+     (timestamp 0100192B)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C31
+    (property 
+     (timestamp 01001935)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C34
+    (property 
+     (timestamp 010039FF)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C37
+    (property 
+     (timestamp 01008B9C)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C38
+    (property 
+     (timestamp 01008BA6)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C10
+    (property 
+     (timestamp 0100CC72)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C11
+    (property 
+     (timestamp 0100CC7C)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C44
+    (property 
+     (timestamp 01003A2E)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C14
+    (property 
+     (timestamp 0100D5FF)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 5F)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C15
+    (property 
+     (timestamp 00FFF971)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C16
+    (property 
+     (timestamp 00FFF985)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C17
+    (property 
+     (timestamp 00FFFF16)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C18
+    (property 
+     (timestamp 00FFFF02)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 100nf)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603)))
+   (place C19
+    (property 
+     (timestamp 0100720A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_0805_50V_X7R_100pF-0.1uF")
+     (VOLT 50V)
+     (Value 10uF)
+     (TOL %)
+     (TYPE X7R)
+     ("PCB Footprint" 0603))))
+  (component MCP7940N_0
+   (place U4
+    (property 
+     (timestamp 0100C02F)
+     ("Source Package" MCP7940N_0)
+     (Value MCP7940N)
+     ("PCB Footprint" SO8))))
+  (component dipsw2
+   (place SW1
+    (property 
+     (timestamp 0100B166)
+     ("Source Package" dipsw2)
+     (Value dipsw2)
+     ("PCB Footprint" dipsw2)))
+   (place SW2
+    (property 
+     (timestamp 0100B37D)
+     ("Source Package" dipsw2)
+     (Value dipsw2)
+     ("PCB Footprint" dipsw2)))
+   (place SW4
+    (property 
+     (timestamp 0100B345)
+     ("Source Package" dipsw2)
+     (Value dipsw2)
+     ("PCB Footprint" dipsw2))))
+  (component "DIODE SCHOTTKY"
+   (place D10
+    (property 
+     (timestamp 0100820D)
+     ("Source Package" "DIODE SCHOTTKY")
+     (Value PMEG2010EH)
+     ("PCB Footprint" SOD123)))
+   (place D1
+    (property 
+     (timestamp 01007ADC)
+     ("Source Package" "DIODE SCHOTTKY")
+     (Value PMEG2010EH)
+     ("PCB Footprint" SOD123)))
+   (place D2
+    (property 
+     (timestamp 01012B7E)
+     ("Source Package" "DIODE SCHOTTKY")
+     (Value PMEG2010EH)
+     ("PCB Footprint" SOD123)))
+   (place D3
+    (property 
+     (timestamp 0100821A)
+     ("Source Package" "DIODE SCHOTTKY")
+     (Value PMEG2010EH)
+     ("PCB Footprint" SOD123)))
+   (place D8
+    (property 
+     (timestamp 01007DE4)
+     ("Source Package" "DIODE SCHOTTKY")
+     (Value PMEG2010EH)
+     ("PCB Footprint" SOD123)))
+   (place D9
+    (property 
+     (timestamp 0101145F)
+     ("Source Package" "DIODE SCHOTTKY")
+     (Value PMEG2010EH)
+     ("PCB Footprint" SOD123))))
+  (component dipsw3
+   (place SW3
+    (property 
+     (timestamp 01002898)
+     ("Source Package" dipsw3)
+     (Value dipsw3)
+     ("PCB Footprint" DIPSW3))))
+  (component CON3_4
+   (place J1
+    (property 
+     (timestamp 00FF91B1)
+     ("Source Package" CON3_4)
+     (Value "UART interface")
+     ("PCB Footprint" MOLEX_SL_3P))))
+  (component "SMT_BAS70-04_0"
+   (place CR40
+    (property 
+     (timestamp 01009C2A)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR41
+    (property 
+     (timestamp 0100A1D3)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR10
+    (property 
+     (timestamp 0101872B)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR42
+    (property 
+     (timestamp 010105C9)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR11
+    (property 
+     (timestamp 010185D7)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR43
+    (property 
+     (timestamp 01010742)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR12
+    (property 
+     (timestamp 01016CD8)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR13
+    (property 
+     (timestamp 00FF96BA)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR14
+    (property 
+     (timestamp 0100E3B4)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR15
+    (property 
+     (timestamp 0100E394)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR16
+    (property 
+     (timestamp 00FF98CA)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR17
+    (property 
+     (timestamp 00FF99FE)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR18
+    (property 
+     (timestamp 00FF9AFD)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR19
+    (property 
+     (timestamp 00FF99C0)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR20
+    (property 
+     (timestamp 01018330)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR21
+    (property 
+     (timestamp 01018483)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR22
+    (property 
+     (timestamp 00FF9B3B)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR23
+    (property 
+     (timestamp 00FF9C40)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR24
+    (property 
+     (timestamp 00FF9C7E)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR26
+    (property 
+     (timestamp 00FF9D89)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR27
+    (property 
+     (timestamp 0100FEDA)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR28
+    (property 
+     (timestamp 00FF9DC7)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR29
+    (property 
+     (timestamp 0100FEFA)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR30
+    (property 
+     (timestamp 00FF9F1F)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR1
+    (property 
+     (timestamp 01019F7E)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR31
+    (property 
+     (timestamp 0100FB88)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR2
+    (property 
+     (timestamp 0101A35E)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR32
+    (property 
+     (timestamp 00FF9F55)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR3
+    (property 
+     (timestamp 0101A4C7)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR33
+    (property 
+     (timestamp 0100FBA8)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR4
+    (property 
+     (timestamp 0101A917)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR34
+    (property 
+     (timestamp 0100FBC8)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR5
+    (property 
+     (timestamp 01018DD9)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR35
+    (property 
+     (timestamp 0100FBE8)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR6
+    (property 
+     (timestamp 01018C81)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR36
+    (property 
+     (timestamp 0100FC08)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR7
+    (property 
+     (timestamp 01018B2B)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR37
+    (property 
+     (timestamp 0100FC28)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR8
+    (property 
+     (timestamp 010189D6)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR38
+    (property 
+     (timestamp 0100FC48)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR9
+    (property 
+     (timestamp 0101887F)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23)))
+   (place CR39
+    (property 
+     (timestamp 0100FC68)
+     (CURRENT A)
+     ("EMD P/N" "EMD P/N")
+     ("Source Package" "SMT_BAS70-04_0")
+     (VOLT 70V)
+     (Value "BAS70-04")
+     (I 200mA)
+     ("PCB Footprint" SOT23))))
+  (component MAX3081/SO_0
+   (place U5
+    (property 
+     (timestamp 00FFF449)
+     ("Source Package" MAX3081/SO_0)
+     (Value MAX3081/SO)
+     ("PCB Footprint" SO8))))
+  (component "RES + Dot"
+   (place R1
+    (property 
+     (timestamp 01019850)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R2
+    (property 
+     (timestamp 010015F2)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R3
+    (property 
+     (timestamp 010015FF)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R4
+    (property 
+     (timestamp 01019848)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R5
+    (property 
+     (timestamp 01013820)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R6
+    (property 
+     (timestamp 0100D60C)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R7
+    (property 
+     (timestamp 01000400)
+     ("Source Package" "RES + Dot")
+     (Value 120R)
+     ("PCB Footprint" 0603)))
+   (place R8
+    (property 
+     (timestamp 0100044F)
+     ("Source Package" "RES + Dot")
+     (Value 120R)
+     ("PCB Footprint" 0603)))
+   (place R9
+    (property 
+     (timestamp 0100759A)
+     ("Source Package" "RES + Dot")
+     (Value 10R)
+     ("PCB Footprint" 1206)))
+   (place R10
+    (property 
+     (timestamp 010075D2)
+     ("Source Package" "RES + Dot")
+     (Value 10R)
+     ("PCB Footprint" 1206)))
+   (place R11
+    (property 
+     (timestamp 01007604)
+     ("Source Package" "RES + Dot")
+     (Value 10R)
+     ("PCB Footprint" 1206)))
+   (place R12
+    (property 
+     (timestamp 01007656)
+     ("Source Package" "RES + Dot")
+     (Value 10R)
+     ("PCB Footprint" 1206)))
+   (place R13
+    (property 
+     (timestamp 0100767E)
+     ("Source Package" "RES + Dot")
+     (Value 10R)
+     ("PCB Footprint" 1206)))
+   (place R14
+    (property 
+     (timestamp 01001E5D)
+     ("Source Package" "RES + Dot")
+     (Value 4.7k)
+     ("PCB Footprint" 0603)))
+   (place R15
+    (property 
+     (timestamp 01001E6A)
+     ("Source Package" "RES + Dot")
+     (Value 4.7k)
+     ("PCB Footprint" 0603)))
+   (place R16
+    (property 
+     (timestamp 01008F8C)
+     ("Source Package" "RES + Dot")
+     (Value 10R)
+     ("PCB Footprint" 0603)))
+   (place R17
+    (property 
+     (timestamp 01002CD3)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R18
+    (property 
+     (timestamp 0100127E)
+     ("Source Package" "RES + Dot")
+     (Value 1k)
+     ("PCB Footprint" 0603)))
+   (place R19
+    (property 
+     (timestamp 01001204)
+     ("Source Package" "RES + Dot")
+     (Value 1k)
+     ("PCB Footprint" 0603)))
+   (place R20
+    (property 
+     (timestamp 0100118B)
+     ("Source Package" "RES + Dot")
+     (Value 1k)
+     ("PCB Footprint" 0603)))
+   (place R21
+    (property 
+     (timestamp 01001058)
+     ("Source Package" "RES + Dot")
+     (Value 1k)
+     ("PCB Footprint" 0603)))
+   (place R22
+    (property 
+     (timestamp 01002CDB)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603)))
+   (place R24
+    (property 
+     (timestamp 01002CE3)
+     ("Source Package" "RES + Dot")
+     (Value 10k)
+     ("PCB Footprint" 0603))))
+  (component "R-783.3-1.0"
+   (place U7
+    (property 
+     (timestamp 010039D7)
+     ("Source Package" "R-783.3-1.0")
+     (Value "R-78B3.3-1.0")
+     ("PCB Footprint" "R-78BXX")))))
+ (library
+  (image "SMT_BAS70-04_0"
+   (property 
+    (sourcelib D:\\PROJETS24\\ORCADES\\P02401A1.DSN)
+    (VOLT 70V)
+    (I 200mA)
+    ("EMD P/N" "EMD P/N")
+    (CURRENT A))
+   (pin 999 1
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3Vtvs)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname K/A)
+     (pintype 4)
+     (Name K/A)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815287)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image RES_0
+   (property 
+    (sourcelib E:\\LYBRARYES\\ANDRE\\PROJETS\\IDEYA2\\LENEARDIMFIXPOWER.DSN))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815279)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815287)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image LED
+   (property 
+    (sourcelib D:\\PARTSWIN\\CADENCE\\SPB_23.1\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 2
+    (property 
+     (pinname ANODE)
+     (pintype 4)
+     (Name ANODE)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N167819500)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname CATHODE)
+     (pintype 4)
+     (Name CATHODE)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "SMT_0805_50V_X7R_100pF-0.1uF"
+   (property 
+    (sourcelib "V:\\PROJETS\\REPERTOIRE COMMUN POUR GROUPE MATERIEL\\LIBRARY ORCAD\\CAPACITOR SMT.OLB")
+    (TOL %)
+    (TYPE X7R)
+    (VOLT 50V)
+    ("EMD P/N" "EMD P/N"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 12V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "GEN4-UPA_0"
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname +5V)
+     (pintype 4)
+     (Name +5V)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 5V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname TXD)
+     (pintype 4)
+     (Name TXD)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname RXD)
+     (pintype 4)
+     (Name RXD)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname RESET)
+     (pintype 4)
+     (Name RESET)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16824781)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname "GPIO13 <PA12>")
+     (pintype 4)
+     (Name "GPIO13 <PA12>")
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname "GPIO14 <PA13>")
+     (pintype 4)
+     (Name "GPIO14 <PA13>")
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA10)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname "GPIO15 <PA14>")
+     (pintype 4)
+     (Name "GPIO15 <PA14>")
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA11)
+     (Order 7)
+     ("Is No Connect" False)))
+   (pin 999 9
+    (property 
+     (pinname "GPIO16 <PA15>")
+     (pintype 4)
+     (Name "GPIO16 <PA15>")
+     (Number 9)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SCLL)
+     (Order 8)
+     ("Is No Connect" False)))
+   (pin 999 10
+    (property 
+     (pinname "GPIO17 NC")
+     (pintype 4)
+     (Name "GPIO17 NC")
+     (Number 10)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SDAL)
+     (Order 9)
+     ("Is No Connect" False)))
+   (pin 999 11
+    (property 
+     (pinname AIDENB)
+     (pintype 4)
+     (Name AIDENB)
+     (Number 11)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 10)
+     ("Is No Connect" False)))
+   (pin 999 12
+    (property 
+     (pinname "AUDIO-OUT")
+     (pintype 4)
+     (Name "AUDIO-OUT")
+     (Number 12)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 11)
+     ("Is No Connect" False)))
+   (pin 999 13
+    (property 
+     (pinname "GPIO1 <PA3>")
+     (pintype 4)
+     (Name "GPIO1 <PA3>")
+     (Number 13)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO1)
+     (Order 12)
+     ("Is No Connect" False)))
+   (pin 999 14
+    (property 
+     (pinname "GPIO2 <PA2>")
+     (pintype 4)
+     (Name "GPIO2 <PA2>")
+     (Number 14)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO2)
+     (Order 13)
+     ("Is No Connect" False)))
+   (pin 999 15
+    (property 
+     (pinname "GPIO3 <PA1>")
+     (pintype 4)
+     (Name "GPIO3 <PA1>")
+     (Number 15)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO3)
+     (Order 14)
+     ("Is No Connect" False)))
+   (pin 999 16
+    (property 
+     (pinname "GPIO4 <PA0>")
+     (pintype 4)
+     (Name "GPIO4 <PA0>")
+     (Number 16)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO4)
+     (Order 15)
+     ("Is No Connect" False)))
+   (pin 999 17
+    (property 
+     (pinname "GPIO5 <PA9>")
+     (pintype 4)
+     (Name "GPIO5 <PA9>")
+     (Number 17)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO5)
+     (Order 16)
+     ("Is No Connect" False)))
+   (pin 999 18
+    (property 
+     (pinname "GPIO6 <PA8>")
+     (pintype 4)
+     (Name "GPIO6 <PA8>")
+     (Number 18)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO6)
+     (Order 17)
+     ("Is No Connect" False)))
+   (pin 999 19
+    (property 
+     (pinname "GPIO7 <PA7>")
+     (pintype 4)
+     (Name "GPIO7 <PA7>")
+     (Number 19)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO7)
+     (Order 18)
+     ("Is No Connect" False)))
+   (pin 999 20
+    (property 
+     (pinname "GPIO8 <PA6>")
+     (pintype 4)
+     (Name "GPIO8 <PA6>")
+     (Number 20)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO8)
+     (Order 19)
+     ("Is No Connect" False)))
+   (pin 999 21
+    (property 
+     (pinname "GPIO9 <PA5>")
+     (pintype 4)
+     (Name "GPIO9 <PA5>")
+     (Number 21)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO9)
+     (Order 20)
+     ("Is No Connect" False)))
+   (pin 999 22
+    (property 
+     (pinname "GPIO10 <PA4>")
+     (pintype 4)
+     (Name "GPIO10 <PA4>")
+     (Number 22)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO10)
+     (Order 21)
+     ("Is No Connect" False)))
+   (pin 999 23
+    (property 
+     (pinname "GPIO11 <PA10>")
+     (pintype 4)
+     (Name "GPIO11 <PA10>")
+     (Number 23)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO11)
+     (Order 22)
+     ("Is No Connect" False)))
+   (pin 999 24
+    (property 
+     (pinname "GPIO12 <PA11>")
+     (pintype 4)
+     (Name "GPIO12 <PA11>")
+     (Number 24)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO12)
+     (Order 23)
+     ("Is No Connect" False))))
+  (image DM320119_GR_11
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname NC)
+     (pintype 4)
+     (Name NC)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname ID)
+     (pintype 4)
+     (Name ID)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname "CDCRX / PA22")
+     (pintype 4)
+     (Name "CDCRX / PA22")
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname "CDCTX / PB22")
+     (pintype 4)
+     (Name "CDCTX / PB22")
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname DBG1)
+     (pintype 4)
+     (Name DBG1)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname DBG2)
+     (pintype 4)
+     (Name DBG2)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname PA08)
+     (pintype 4)
+     (Name PA08)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA08)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname PA09)
+     (pintype 4)
+     (Name PA09)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA09)
+     (Order 7)
+     ("Is No Connect" False)))
+   (pin 999 9
+    (property 
+     (pinname PA12)
+     (pintype 4)
+     (Name PA12)
+     (Number 9)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA12)
+     (Order 8)
+     ("Is No Connect" False)))
+   (pin 999 10
+    (property 
+     (pinname PA13)
+     (pintype 4)
+     (Name PA13)
+     (Number 10)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA13)
+     (Order 9)
+     ("Is No Connect" False)))
+   (pin 999 11
+    (property 
+     (pinname PA16)
+     (pintype 4)
+     (Name PA16)
+     (Number 11)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA16)
+     (Order 10)
+     ("Is No Connect" False)))
+   (pin 999 12
+    (property 
+     (pinname PA19)
+     (pintype 4)
+     (Name PA19)
+     (Number 12)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA19)
+     (Order 11)
+     ("Is No Connect" False)))
+   (pin 999 13
+    (property 
+     (pinname PA17)
+     (pintype 4)
+     (Name PA17)
+     (Number 13)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA17)
+     (Order 12)
+     ("Is No Connect" False)))
+   (pin 999 14
+    (property 
+     (pinname PA18)
+     (pintype 4)
+     (Name PA18)
+     (Number 14)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA18)
+     (Order 13)
+     ("Is No Connect" False)))
+   (pin 999 15
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 15)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 14)
+     ("Is No Connect" False)))
+   (pin 999 16
+    (property 
+     (pinname PA20)
+     (pintype 4)
+     (Name PA20)
+     (Number 16)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA20)
+     (Order 15)
+     ("Is No Connect" False)))
+   (pin 999 17
+    (property 
+     (pinname PA21)
+     (pintype 4)
+     (Name PA21)
+     (Number 17)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA21)
+     (Order 16)
+     ("Is No Connect" False)))
+   (pin 999 18
+    (property 
+     (pinname PB02)
+     (pintype 4)
+     (Name PB02)
+     (Number 18)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB02)
+     (Order 17)
+     ("Is No Connect" False)))
+   (pin 999 19
+    (property 
+     (pinname PB03)
+     (pintype 4)
+     (Name PB03)
+     (Number 19)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB03)
+     (Order 18)
+     ("Is No Connect" False)))
+   (pin 999 20
+    (property 
+     (pinname PA10)
+     (pintype 4)
+     (Name PA10)
+     (Number 20)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA10)
+     (Order 19)
+     ("Is No Connect" False)))
+   (pin 999 21
+    (property 
+     (pinname PA11)
+     (pintype 4)
+     (Name PA11)
+     (Number 21)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA11)
+     (Order 20)
+     ("Is No Connect" False)))
+   (pin 999 22
+    (property 
+     (pinname PA00)
+     (pintype 4)
+     (Name PA00)
+     (Number 22)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA00)
+     (Order 21)
+     ("Is No Connect" False)))
+   (pin 999 23
+    (property 
+     (pinname PA01)
+     (pintype 4)
+     (Name PA01)
+     (Number 23)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA01)
+     (Order 22)
+     ("Is No Connect" False)))
+   (pin 999 24
+    (property 
+     (pinname ..GND)
+     (pintype 4)
+     (Name ..GND)
+     (Number 24)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 23)
+     ("Is No Connect" False)))
+   (pin 999 25
+    (property 
+     (pinname .GND)
+     (pintype 4)
+     (Name .GND)
+     (Number 25)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 24)
+     ("Is No Connect" False)))
+   (pin 999 26
+    (property 
+     (pinname PA14)
+     (pintype 4)
+     (Name PA14)
+     (Number 26)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA14)
+     (Order 25)
+     ("Is No Connect" False)))
+   (pin 999 27
+    (property 
+     (pinname PA15)
+     (pintype 4)
+     (Name PA15)
+     (Number 27)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA15)
+     (Order 26)
+     ("Is No Connect" False)))
+   (pin 999 28
+    (property 
+     (pinname PA24)
+     (pintype 4)
+     (Name PA24)
+     (Number 28)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA24)
+     (Order 27)
+     ("Is No Connect" False)))
+   (pin 999 29
+    (property 
+     (pinname PA25)
+     (pintype 4)
+     (Name PA25)
+     (Number 29)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA25)
+     (Order 28)
+     ("Is No Connect" False)))
+   (pin 999 30
+    (property 
+     (pinname PA23)
+     (pintype 4)
+     (Name PA23)
+     (Number 30)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA23)
+     (Order 29)
+     ("Is No Connect" False)))
+   (pin 999 31
+    (property 
+     (pinname PB23)
+     (pintype 4)
+     (Name PB23)
+     (Number 31)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB23)
+     (Order 30)
+     ("Is No Connect" False)))
+   (pin 999 32
+    (property 
+     (pinname PA27)
+     (pintype 4)
+     (Name PA27)
+     (Number 32)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA27)
+     (Order 31)
+     ("Is No Connect" False)))
+   (pin 999 33
+    (property 
+     (pinname PA28)
+     (pintype 4)
+     (Name PA28)
+     (Number 33)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA28)
+     (Order 32)
+     ("Is No Connect" False)))
+   (pin 999 34
+    (property 
+     (pinname GND..)
+     (pintype 4)
+     (Name GND..)
+     (Number 34)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 33)
+     ("Is No Connect" False)))
+   (pin 999 35
+    (property 
+     (pinname PA02)
+     (pintype 4)
+     (Name PA02)
+     (Number 35)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA02)
+     (Order 34)
+     ("Is No Connect" False)))
+   (pin 999 36
+    (property 
+     (pinname PA03)
+     (pintype 4)
+     (Name PA03)
+     (Number 36)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA03)
+     (Order 35)
+     ("Is No Connect" False)))
+   (pin 999 37
+    (property 
+     (pinname PB08)
+     (pintype 4)
+     (Name PB08)
+     (Number 37)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB08)
+     (Order 36)
+     ("Is No Connect" False)))
+   (pin 999 38
+    (property 
+     (pinname PB09)
+     (pintype 4)
+     (Name PB09)
+     (Number 38)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB09)
+     (Order 37)
+     ("Is No Connect" False)))
+   (pin 999 39
+    (property 
+     (pinname PA04)
+     (pintype 4)
+     (Name PA04)
+     (Number 39)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA04)
+     (Order 38)
+     ("Is No Connect" False)))
+   (pin 999 40
+    (property 
+     (pinname PA05)
+     (pintype 4)
+     (Name PA05)
+     (Number 40)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA05)
+     (Order 39)
+     ("Is No Connect" False)))
+   (pin 999 41
+    (property 
+     (pinname PA06)
+     (pintype 4)
+     (Name PA06)
+     (Number 41)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA06)
+     (Order 40)
+     ("Is No Connect" False)))
+   (pin 999 42
+    (property 
+     (pinname PA07)
+     (pintype 4)
+     (Name PA07)
+     (Number 42)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA07)
+     (Order 41)
+     ("Is No Connect" False)))
+   (pin 999 43
+    (property 
+     (pinname VTG)
+     (pintype 4)
+     (Name VTG)
+     (Number 43)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 42)
+     ("Is No Connect" False)))
+   (pin 999 44
+    (property 
+     (pinname GND.)
+     (pintype 4)
+     (Name GND.)
+     (Number 44)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 43)
+     ("Is No Connect" False)))
+   (pin 999 45
+    (property 
+     (pinname DBG0)
+     (pintype 4)
+     (Name DBG0)
+     (Number 45)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 44)
+     ("Is No Connect" False)))
+   (pin 999 46
+    (property 
+     (pinname DBG3)
+     (pintype 4)
+     (Name DBG3)
+     (Number 46)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16747216)
+     (Order 45)
+     ("Is No Connect" False)))
+   (pin 999 47
+    (property 
+     (pinname VOFF)
+     (pintype 4)
+     (Name VOFF)
+     (Number 47)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 46)
+     ("Is No Connect" False)))
+   (pin 999 48
+    (property 
+     (pinname VBUS)
+     (pintype 4)
+     (Name VBUS)
+     (Number 48)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 47)
+     ("Is No Connect" False))))
+  (image "RES + Dot"
+   (property 
+    (sourcelib "C:\\PROJETS\\DEVELOPPEMENT MATERIEL\\LIB-ORCAD\\ING-PROD.OLB"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SDAL)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image AT24HC02C_1
+   (property 
+    (sourcelib E:\\LYBRARYES\\ANDRE\\PROJETS\\PO2401\\P02401A8.DSN))
+   (pin 999 1
+    (property 
+     (pinname nc)
+     (pintype 4)
+     (Name nc)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname nc)
+     (pintype 4)
+     (Name nc)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname A2)
+     (pintype 4)
+     (Name A2)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname SDA)
+     (pintype 4)
+     (Name SDA)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SCLL)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname SCL)
+     (pintype 4)
+     (Name SCL)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SDAL)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname WP)
+     (pintype 4)
+     (Name WP)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname VCC)
+     (pintype 4)
+     (Name VCC)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 7)
+     ("Is No Connect" False))))
+  (image MCP7940N_0
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname X1)
+     (pintype 4)
+     (Name X1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16826363)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname X2)
+     (pintype 4)
+     (Name X2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16826401)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname Bat)
+     (pintype 4)
+     (Name Bat)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16832338)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname SDA)
+     (pintype 4)
+     (Name SDA)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SDAL)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname SCL)
+     (pintype 4)
+     (Name SCL)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SCLL)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname MFP)
+     (pintype 4)
+     (Name MFP)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname VCC)
+     (pintype 4)
+     (Name VCC)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 7)
+     ("Is No Connect" False))))
+  (image "CAP NP"
+   (property 
+    (sourcelib D:\\PARTSWIN\\CADENCE\\SPB_23.1\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image MAX3081/SO_0
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 2
+    (property 
+     (pinname RO)
+     (pintype 2)
+     (Name RO)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Output)
+     ("Net Name" PA21)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname DI)
+     (pintype 0)
+     (Name DI)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" PA20)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname Y)
+     (pintype 2)
+     (Name Y)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Output)
+     ("Net Name" Y)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname Z)
+     (pintype 2)
+     (Name Z)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Output)
+     ("Net Name" Z)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname B)
+     (pintype 0)
+     (Name B)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" B)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname A)
+     (pintype 0)
+     (Name A)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Input)
+     ("Net Name" A)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname 5V)
+     (pintype 4)
+     (Name 5V)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 5V)
+     (Order 7)
+     ("Is No Connect" False))))
+  (image AT24HC02C_0
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname A0)
+     (pintype 4)
+     (Name A0)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16787614)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname A1)
+     (pintype 4)
+     (Name A1)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16787618)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname A2)
+     (pintype 4)
+     (Name A2)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16787621)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname SDA)
+     (pintype 4)
+     (Name SDA)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA12)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname SCL)
+     (pintype 4)
+     (Name SCL)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA13)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname WP)
+     (pintype 4)
+     (Name WP)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname VCC)
+     (pintype 4)
+     (Name VCC)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 7)
+     ("Is No Connect" False))))
+  (image "R-783.3-1.0"
+   (property 
+    (sourcelib "C:\\PROJETS\\RD-20500\\DÉVELOPPEMENT MATÉRIEL\\LIB_ORCAD\\LIBRARY_ANDRE.OLB"))
+   (pin 999 1
+    (property 
+     (pinname Vin)
+     (pintype 4)
+     (Name Vin)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 12V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname Vout)
+     (pintype 4)
+     (Name Vout)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image "R-785-1_0.0"
+   (property 
+    (sourcelib "C:\\PROJETS\\RD-20500\\01 PIÈCES\\11041.003 80PF & 135PF TEST JIG\\11041.054 ADAPTER\\ORCAD\\11041054E3.DSN"))
+   (pin 999 1
+    (property 
+     (pinname Vin)
+     (pintype 4)
+     (Name Vin)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 12V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname Vout)
+     (pintype 4)
+     (Name Vout)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 5V)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image TLV2371_0
+   (property 
+    (sourcelib E:\\LYBRARYES\\ANDRE\\PROJETS\\IDEYA2\\LENEARDIMFIXPOWER.DSN))
+   (pin 999 4
+    (property 
+     (pinname "-")
+     (pintype 4)
+     (Name "-")
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815279)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname +)
+     (pintype 4)
+     (Name +)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815205)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname OUT)
+     (pintype 4)
+     (Name OUT)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815279)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname VDD)
+     (pintype 4)
+     (Name VDD)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 4)
+     ("Is No Connect" False))))
+  (image DIODE
+   (property 
+    (sourcelib D:\\PARTSWIN\\CADENCE\\SPB_23.1\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 2
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16832326)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 1
+    (property 
+     (pinname K)
+     (pintype 4)
+     (Name K)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16832338)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image "PUSHBUTTON-FSM_0"
+   (property 
+    (sourcelib D:\\ANDRESHEMAS\\TESTATSAMD21G.DSN))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16747216)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname 4)
+     (pintype 4)
+     (Name 4)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16747216)
+     (Order 3)
+     ("Is No Connect" False))))
+  (image CRYSTAL
+   (property 
+    (sourcelib \\\\VAULT1\\ORCADS\\CADS\\LIBRARYES\\LIB_ORCAD\\BENCHS.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16826401)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16826363)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image CAP
+   (property 
+    (sourcelib "C:\\PROGRAM FILES\\ORCAD\\CAPTURE\\LIBRARY\\OLDLIBS\\PSPICE.OLB"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 12V)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image CAP_AXIAL
+   (property 
+    (sourcelib "E:\\DOWNLOADS\\INSTRUMENTS SOFTWARE\\LIB-ORCAD\\CAPACITOR CERAMIC DISC.OLB")
+    ("EMD P/N" "EMD P/N")
+    (VOLT 100V)
+    (TYPE X7R)
+    (TOL %))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 12V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image Cap
+   (property 
+    (sourcelib "\\\\VAULT1\\ORCADS\\CADS\\LIBRARYES\\LIB_ORCAD\\FAULT-DETECTOR-COMPONENTS.OLB"))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" 1)
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" 1)
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image CON3_4
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname TX)
+     (pintype 4)
+     (Name TX)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA08)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname RX)
+     (pintype 4)
+     (Name RX)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA09)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 2)
+     ("Is No Connect" False))))
+  (image "DIODE SCHOTTKY"
+   (property 
+    (sourcelib D:\\PARTSWIN\\CADENCE\\SPB_23.1\\TOOLS\\CAPTURE\\LIBRARY\\DISCRETE.OLB))
+   (pin 999 1
+    (property 
+     (pinname ANODE)
+     (pintype 4)
+     (Name ANODE)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname CATHODE)
+     (pintype 4)
+     (Name CATHODE)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 5V)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image CON6_2
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname +3.3V)
+     (pintype 4)
+     (Name +3.3V)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname MOSI)
+     (pintype 4)
+     (Name MOSI)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA16)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname MISO)
+     (pintype 4)
+     (Name MISO)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA19)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname SCK)
+     (pintype 4)
+     (Name SCK)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA17)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname SS)
+     (pintype 4)
+     (Name SS)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA18)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 5)
+     ("Is No Connect" False))))
+  (image CON17_0
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 5V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO1)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname 4)
+     (pintype 4)
+     (Name 4)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO2)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname 5)
+     (pintype 4)
+     (Name 5)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO3)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname 6)
+     (pintype 4)
+     (Name 6)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO4)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname 7)
+     (pintype 4)
+     (Name 7)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO5)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname 8)
+     (pintype 4)
+     (Name 8)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO6)
+     (Order 7)
+     ("Is No Connect" False)))
+   (pin 999 9
+    (property 
+     (pinname 9)
+     (pintype 4)
+     (Name 9)
+     (Number 9)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO7)
+     (Order 8)
+     ("Is No Connect" False)))
+   (pin 999 10
+    (property 
+     (pinname 10)
+     (pintype 4)
+     (Name 10)
+     (Number 10)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO8)
+     (Order 9)
+     ("Is No Connect" False)))
+   (pin 999 11
+    (property 
+     (pinname 11)
+     (pintype 4)
+     (Name 11)
+     (Number 11)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO9)
+     (Order 10)
+     ("Is No Connect" False)))
+   (pin 999 12
+    (property 
+     (pinname 12)
+     (pintype 4)
+     (Name 12)
+     (Number 12)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO10)
+     (Order 11)
+     ("Is No Connect" False)))
+   (pin 999 13
+    (property 
+     (pinname 13)
+     (pintype 4)
+     (Name 13)
+     (Number 13)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO11)
+     (Order 12)
+     ("Is No Connect" False)))
+   (pin 999 14
+    (property 
+     (pinname 14)
+     (pintype 4)
+     (Name 14)
+     (Number 14)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GPIO12)
+     (Order 13)
+     ("Is No Connect" False)))
+   (pin 999 15
+    (property 
+     (pinname 15)
+     (pintype 4)
+     (Name 15)
+     (Number 15)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SDAL)
+     (Order 14)
+     ("Is No Connect" False)))
+   (pin 999 16
+    (property 
+     (pinname 16)
+     (pintype 4)
+     (Name 16)
+     (Number 16)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" SCLL)
+     (Order 15)
+     ("Is No Connect" False)))
+   (pin 999 17
+    (property 
+     (pinname 17)
+     (pintype 4)
+     (Name 17)
+     (Number 17)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 16)
+     ("Is No Connect" False))))
+  (image CON6_3
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname +12V)
+     (pintype 4)
+     (Name +12V)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N168051130)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname +5V)
+     (pintype 4)
+     (Name +5V)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N168051131)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname +3.3V)
+     (pintype 4)
+     (Name +3.3V)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N168051132)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname +5Vtvs)
+     (pintype 4)
+     (Name +5Vtvs)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N168051133)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname +3.3Vtvs)
+     (pintype 4)
+     (Name +3.3Vtvs)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N168051134)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 5)
+     ("Is No Connect" False))))
+  (image CON6_1
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname 5v)
+     (pintype 4)
+     (Name 5v)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 5V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname A)
+     (pintype 4)
+     (Name A)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" A)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname B)
+     (pintype 4)
+     (Name B)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" B)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname Y)
+     (pintype 4)
+     (Name Y)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" Y)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname Z)
+     (pintype 4)
+     (Name Z)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" Z)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 5)
+     ("Is No Connect" False))))
+  (image CON14_2
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname 3.3v)
+     (pintype 4)
+     (Name 3.3v)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname PA00)
+     (pintype 4)
+     (Name PA00)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA00)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname PA01)
+     (pintype 4)
+     (Name PA01)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA01)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname PA14)
+     (pintype 4)
+     (Name PA14)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA14)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname PA15)
+     (pintype 4)
+     (Name PA15)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA15)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname PA24)
+     (pintype 4)
+     (Name PA24)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA24)
+     (Order 5)
+     ("Is No Connect" False)))
+   (pin 999 7
+    (property 
+     (pinname PA25)
+     (pintype 4)
+     (Name PA25)
+     (Number 7)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA25)
+     (Order 6)
+     ("Is No Connect" False)))
+   (pin 999 8
+    (property 
+     (pinname PB08)
+     (pintype 4)
+     (Name PB08)
+     (Number 8)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB08)
+     (Order 7)
+     ("Is No Connect" False)))
+   (pin 999 9
+    (property 
+     (pinname PB09)
+     (pintype 4)
+     (Name PB09)
+     (Number 9)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB09)
+     (Order 8)
+     ("Is No Connect" False)))
+   (pin 999 10
+    (property 
+     (pinname PA04)
+     (pintype 4)
+     (Name PA04)
+     (Number 10)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA04)
+     (Order 9)
+     ("Is No Connect" False)))
+   (pin 999 11
+    (property 
+     (pinname PA05)
+     (pintype 4)
+     (Name PA05)
+     (Number 11)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA05)
+     (Order 10)
+     ("Is No Connect" False)))
+   (pin 999 12
+    (property 
+     (pinname PA06)
+     (pintype 4)
+     (Name PA06)
+     (Number 12)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA06)
+     (Order 11)
+     ("Is No Connect" False)))
+   (pin 999 13
+    (property 
+     (pinname PA07)
+     (pintype 4)
+     (Name PA07)
+     (Number 13)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA07)
+     (Order 12)
+     ("Is No Connect" False)))
+   (pin 999 14
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 14)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 13)
+     ("Is No Connect" False))))
+  (image CON2_0
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname +12v)
+     (pintype 4)
+     (Name +12v)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 12V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image CON4_2
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname 3.3v)
+     (pintype 4)
+     (Name 3.3v)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" 3.3V)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname SDA)
+     (pintype 4)
+     (Name SDA)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA12)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname SCL)
+     (pintype 4)
+     (Name SCL)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PA13)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False))))
+  (image CON2_1
+   (property 
+    (sourcelib C:\\USERS\\ANISO\\ONEDRIVE\\DESKTOP\\ATSAMADPTR.DSN))
+   (pin 999 1
+    (property 
+     (pinname "Vout(0-3.3v)")
+     (pintype 4)
+     (Name "Vout(0-3.3v)")
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16815287)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname GND)
+     (pintype 4)
+     (Name GND)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 1)
+     ("Is No Connect" False))))
+  (image dipsw2
+   (property 
+    (sourcelib E:\\LYBRARYES\\LIB_ORCAD\\AN23X.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB02)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" PB03)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname 4)
+     (pintype 4)
+     (Name 4)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False))))
+  (image dipsw3
+   (property 
+    (sourcelib E:\\LYBRARYES\\LIB_ORCAD\\LIBRARY_ANDRE.OLB))
+   (pin 999 1
+    (property 
+     (pinname 1)
+     (pintype 4)
+     (Name 1)
+     (Number 1)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16787614)
+     (Order 0)
+     ("Is No Connect" False)))
+   (pin 999 2
+    (property 
+     (pinname 2)
+     (pintype 4)
+     (Name 2)
+     (Number 2)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16787618)
+     (Order 1)
+     ("Is No Connect" False)))
+   (pin 999 3
+    (property 
+     (pinname 3)
+     (pintype 4)
+     (Name 3)
+     (Number 3)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" N16787621)
+     (Order 2)
+     ("Is No Connect" False)))
+   (pin 999 4
+    (property 
+     (pinname 4)
+     (pintype 4)
+     (Name 4)
+     (Number 4)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 3)
+     ("Is No Connect" False)))
+   (pin 999 5
+    (property 
+     (pinname 5)
+     (pintype 4)
+     (Name 5)
+     (Number 5)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 4)
+     ("Is No Connect" False)))
+   (pin 999 6
+    (property 
+     (pinname 6)
+     (pintype 4)
+     (Name 6)
+     (Number 6)
+     ("Swap Id" "-1")
+     (Type Passive)
+     ("Net Name" GND)
+     (Order 5)
+     ("Is No Connect" False)))))
+ (network
+  (net 12V
+    (property 
+     (nettype S))
+   (pins
+     U7-1 U8-1 C33-1 C41-1 C32-2 C45-2 J7-1 C19-1 C20-1
+     R9-1 D1-2 D8-2))
+  (net 3.3V
+    (property 
+     (nettype S))
+   (pins
+     U2-43 C8-1 C9-1 J2-1 C1-1 C7-1 R2-2 R3-2 J8-1
+     C30-1 C31-1 R14-2 R15-2 U6-8 C28-1 R17-2 R22-2 R24-2
+     C34-1 U7-3 C35-2 C24-1 C23-1 R11-1 D1-1 D3-2 C37-1
+     C38-1 R16-1 C39-1 U9-5 C40-1 U4-8 C10-1 C11-1 R6-2
+     J6-1 C4-1 U3-3 U3-8 D2-2 J3-2 R4-2 R1-2))
+  (net 3.3VTVS
+    (property 
+     (nettype S))
+   (pins
+     CR13-2 CR16-2 CR17-2 CR19-2 CR18-2 CR22-2 CR24-2 CR23-2 C25-1
+     C29-1 R13-1 CR40-2 CR41-2 CR15-2 CR14-2 CR34-2 CR39-2 CR33-2
+     CR36-2 CR38-2 CR37-2 CR35-2 CR31-2 CR29-2 CR27-2 CR42-2 CR43-2
+     D2-1 C36-2 CR12-2 CR20-2 CR21-2 CR11-2 CR10-2 CR9-2 CR8-2
+     CR7-2 CR6-2 CR5-2 CR1-2 CR2-2 CR3-2 CR4-2))
+  (net 5V
+    (property 
+     (nettype S))
+   (pins
+     U5-1 C15-1 C16-1 J5-1 C18-1 C17-1 U8-3 C44-1 C42-2
+     C21-1 C22-1 R10-1 D8-1 D10-2 U1-1 C6-1 C5-1 D9-2
+     R5-1 J3-1))
+  (net 5VTVS
+    (property 
+     (nettype S))
+   (pins
+     CR26-2 CR28-2 CR30-2 CR32-2 C26-1 C27-1 R12-1 D9-1 C43-2))
+  (net A
+   (pins
+     CR26-3 U5-8 J5-2 R7-2))
+  (net B
+   (pins
+     CR28-3 U5-7 J5-3 R7-1))
+  (net GND
+    (property 
+     (nettype S))
+   (pins
+     U2-15 U2-24 U2-25 U2-34 U2-44 U2-47 PW1-3 PW1-4 C8-2
+     C9-2 C2-2 J1-3 J2-6 C1-2 C7-2 CR13-1 CR16-1 CR17-1
+     CR19-1 CR18-1 CR22-1 CR24-1 CR23-1 CR26-1 CR28-1 CR30-1 CR32-1
+     U5-4 C15-2 C16-2 J5-6 C18-2 C17-2 J8-4 C30-2 C31-2
+     U6-4 U6-7 C28-2 SW3-4 SW3-5 SW3-6 C34-2 U7-2 U8-2
+     C33-2 C44-2 C41-2 C35-1 C32-1 C45-1 C42-1 J7-2 J4-6
+     C19-2 C20-2 C21-2 C22-2 C24-2 C23-2 C26-2 C27-2 C25-2
+     C29-2 D10-1 D3-1 C37-2 C38-2 C46-2 C39-2 R26-1 U9-2
+     C40-2 CR40-1 CR41-1 J9-2 SW1-4 SW1-3 U1-4 C6-2 C5-2
+     C13-2 C12-2 U4-4 C10-2 C11-2 C14-2 CR15-1 CR14-1 J6-14
+     CR34-1 CR39-1 CR33-1 CR36-1 CR38-1 CR37-1 CR35-1 CR31-1 CR29-1
+     CR27-1 CR42-1 CR43-1 C4-2 U3-4 U3-7 C43-1 C36-1 PW2-3
+     PW2-4 C3-2 J3-17 CR12-1 CR20-1 CR21-1 CR11-1 CR10-1 CR9-1
+     CR8-1 CR7-1 CR6-1 CR5-1 CR1-1 CR2-1 CR3-1 CR4-1 CR44-1
+     CR45-1 CR46-1 CR47-1))
+  (net GPIO1
+   (pins
+     U1-13 J3-3 CR12-3))
+  (net GPIO10
+   (pins
+     U1-22 J3-12 CR20-3))
+  (net GPIO11
+   (pins
+     U1-23 J3-13 CR1-3))
+  (net GPIO12
+   (pins
+     U1-24 J3-14 CR2-3))
+  (net GPIO2
+   (pins
+     U1-14 J3-4 CR11-3))
+  (net GPIO3
+   (pins
+     U1-15 J3-5 CR10-3))
+  (net GPIO4
+   (pins
+     U1-16 J3-6 CR9-3))
+  (net GPIO5
+   (pins
+     U1-17 J3-7 CR8-3))
+  (net GPIO6
+   (pins
+     U1-18 J3-8 CR7-3))
+  (net GPIO7
+   (pins
+     U1-19 J3-9 CR6-3))
+  (net GPIO8
+   (pins
+     U1-20 J3-10 CR5-3))
+  (net GPIO9
+   (pins
+     U1-21 J3-11 CR21-3))
+  (net N16747216
+   (pins
+     U2-46 PW1-1 PW1-2 C2-1))
+  (net N16778781
+   (pins
+     R8-2 SW2-3))
+  (net N16778793
+   (pins
+     R8-1 SW2-4))
+  (net N167814000
+   (pins
+     R21-1 CR47-2))
+  (net N167817070
+   (pins
+     R20-1 CR46-2))
+  (net N167818280
+   (pins
+     R19-1 CR45-2))
+  (net N167819500
+   (pins
+     R18-1 CR44-2))
+  (net N16785005
+   (pins
+     R14-1 SW4-3))
+  (net N16785012
+   (pins
+     R15-1 SW4-4))
+  (net N16787614
+   (pins
+     U6-1 SW3-1 R24-1))
+  (net N16787618
+   (pins
+     U6-2 SW3-2 R22-1))
+  (net N16787621
+   (pins
+     U6-3 SW3-3 R17-1))
+  (net N168051130
+   (pins
+     J4-1 R9-2))
+  (net N168051131
+   (pins
+     J4-2 R10-2))
+  (net N168051132
+   (pins
+     J4-3 R11-2))
+  (net N168051133
+   (pins
+     J4-4 R12-2))
+  (net N168051134
+   (pins
+     J4-5 R13-2))
+  (net N16815205
+   (pins
+     R26-2 U9-3 R23-1 CR41-3))
+  (net N16815279
+   (pins
+     R25-1 U9-4 U9-1))
+  (net N16815287
+   (pins
+     R25-2 C46-1 CR40-3 J9-1))
+  (net N16824781
+   (pins
+     U1-5 PW2-1 PW2-2 C3-1 R5-2))
+  (net N16826363
+   (pins
+     C12-1 U4-1 Y1-2))
+  (net N16826401
+   (pins
+     C13-1 U4-2 Y1-1))
+  (net N16832326
+   (pins
+     C14-1 R6-1 CR25-2))
+  (net N16832338
+   (pins
+     U4-3 CR25-1))
+  (net PA00
+   (pins
+     U2-22 J6-2 CR27-3))
+  (net PA01
+   (pins
+     U2-23 J6-3 CR29-3))
+  (net PA02
+   (pins
+     U2-35 R23-2))
+  (net PA03
+   (pins
+     U2-36 R16-2))
+  (net PA04
+   (pins
+     U2-39 J6-10 CR38-3))
+  (net PA05
+   (pins
+     U2-40 J6-11 CR39-3))
+  (net PA06
+   (pins
+     U2-41 J6-12 CR42-3))
+  (net PA07
+   (pins
+     U2-42 J6-13 CR43-3))
+  (net PA08
+   (pins
+     U2-7 J1-1 CR15-3))
+  (net PA09
+   (pins
+     U2-8 J1-2 CR14-3))
+  (net PA10
+   (pins
+     U2-20 U1-7))
+  (net PA11
+   (pins
+     U2-21 U1-8))
+  (net PA12
+   (pins
+     U2-9 CR13-3 J8-2 U6-5 SW4-1))
+  (net PA13
+   (pins
+     U2-10 CR16-3 J8-3 U6-6 SW4-2))
+  (net PA14
+   (pins
+     U2-26 J6-4 CR31-3))
+  (net PA15
+   (pins
+     U2-27 J6-5 CR33-3))
+  (net PA16
+   (pins
+     U2-11 J2-2 CR19-3))
+  (net PA17
+   (pins
+     U2-13 J2-4 CR17-3))
+  (net PA18
+   (pins
+     U2-14 J2-5 CR18-3))
+  (net PA19
+   (pins
+     U2-12 J2-3 CR22-3))
+  (net PA20
+   (pins
+     U2-16 CR23-3 U5-3))
+  (net PA21
+   (pins
+     U2-17 CR24-3 U5-2))
+  (net PA23
+   (pins
+     U2-30 R18-2))
+  (net PA24
+   (pins
+     U2-28 J6-6 CR34-3))
+  (net PA25
+   (pins
+     U2-29 J6-7 CR35-3))
+  (net PA27
+   (pins
+     U2-32 R21-2))
+  (net PA28
+   (pins
+     U2-33 R20-2))
+  (net PB02
+   (pins
+     U2-18 R3-1 SW1-1))
+  (net PB03
+   (pins
+     U2-19 R2-1 SW1-2))
+  (net PB08
+   (pins
+     U2-37 J6-8 CR36-3))
+  (net PB09
+   (pins
+     U2-38 J6-9 CR37-3))
+  (net PB23
+   (pins
+     U2-31 R19-2))
+  (net SCLL
+   (pins
+     U1-9 U4-6 U3-5 J3-16 CR4-3))
+  (net SDAL
+   (pins
+     U1-10 U4-5 U3-6 J3-15 R4-1 R1-1 CR3-3))
+  (net Y
+   (pins
+     CR32-3 U5-5 J5-4 SW2-1))
+  (net Z
+   (pins
+     CR30-3 U5-6 J5-5 SW2-2)))
+)
